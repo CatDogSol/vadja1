@@ -1,0 +1,9 @@
+@import url("trigger.css") only screen and
+    (-ms-high-contrast: active),
+  (-ms-high-contrast: none);
+
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+  .get-a-better-browser-detector {
+    height: 1px;
+  }
+}
